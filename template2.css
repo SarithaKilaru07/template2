@@ -1,0 +1,260 @@
+        body {
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .navigation {
+            background-color: green;
+            padding: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0px 70px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+
+        nav a {
+            text-decoration: none;
+            float: left;
+            padding: 20px;
+            color: black;
+        }
+
+        .logo p {
+            margin: 0;
+        }
+
+        .image {
+            background-image: url('mainbg.jpg');
+            height: 600px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .main {
+            text-align: center;
+            color: white;
+        }
+
+        .main button {
+            background-color: green;
+            padding: 10px 30px;
+            color: white;
+            font-weight: bold;
+        }
+
+        .content {
+            display: flex;
+            justify-content: space-between;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.232);
+            margin: 80px;
+            padding: 10px 50px;
+            height: 35%;
+        }
+
+        .about {
+            width: 60%;
+        }
+
+        .basicinfo {
+            width: 30%;
+        }
+
+        .whatsapp {
+            background-color: rgb(165, 167, 167);
+            /* width: 18px; */
+            border-radius: 50%;
+            color: white;
+            padding: 5px;
+        }
+
+        .twitter {
+            background-color: rgb(165, 167, 167);
+            /* width: 20px;*/
+            border-radius: 50%;
+            color: white;
+            padding: 5px;
+        }
+
+        .facebook {
+            background-color: rgb(165, 167, 167);
+            border-radius: 50%;
+            color: white;
+            padding: 5px;
+        }
+
+        .instagram {
+            background-color: rgb(165, 167, 167);
+            border-radius: 50%;
+            color: white;
+            padding: 5px;
+        }
+
+        .icons {
+            display: flex;
+            justify-content: center;
+            position: absolute;
+            width: 20%;
+            bottom: -10px;
+        }
+
+        .iconspace {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        .skills-box {
+            width: 90%;
+            padding: 20px 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.232);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px 40px;
+            margin: 80px;
+        }
+
+        .skill {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .skill-name {
+            font-size: 14px;
+            margin-bottom: 5px;
+            color: green;
+        }
+
+        /*.progress-bar { 
+            background: #e0e0e0;
+            border-radius: 10px;
+            overflow: hidden;
+            height: 5px;
+            margin-bottom: 5px;
+        }
+        .progress {
+            height: 100%;
+            background: #0eb754;
+            border-radius: 10px;
+        }*
+        .percentage {
+            font-size: 12px;
+            color: #158744;
+            font-weight: bold;
+            align-self: flex-end;
+        }*/
+        .Bachelor {
+            width: 44%;
+            background-color: green;
+            padding: 2px;
+            text-align: center;
+            color: white;
+        }
+
+        .year1 {
+            display: flex;
+            margin: 80px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.232);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .college1 {
+            padding: 5px 15px;
+        }
+
+        .Inter {
+            width: 45%;
+            background-color: green;
+            padding: 2px;
+            text-align: center;
+            color: white;
+        }
+
+        .year2 {
+            display: flex;
+            margin: 80px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.232);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .college2 {
+            padding: 5px 15px;
+        }
+
+        .School {
+            width: 45%;
+            background-color: green;
+            padding: 2px;
+            text-align: center;
+            color: white;
+        }
+
+        .year3 {
+            display: flex;
+            margin: 80px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.232);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .college3 {
+            padding: 5px 15px;
+        }
+
+        input[type=text] {
+            padding: 10px;
+            border-radius: 50px;
+            margin-bottom: 5px;
+            border: 1px solid rgb(198, 196, 196);
+        }
+
+        textarea {
+            border-radius: 50px;
+            padding: 10px;
+            border: 1px solid rgb(198, 196, 196);
+        }
+
+        .b1 {
+            background-color: #158744;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            width: 80px;
+            margin-top: 10px;
+        }
+
+        .contact-me {
+            display: flex;
+            border: 2px solid white;
+            background-color: white;
+            padding: 40px 80px;
+            width: 50%;
+            margin: auto;
+            justify-content: space-around;
+
+        }
+
+        .contact {
+            background-image: url('contact.png');
+            padding: 10%;
+        }
+
+        footer {
+            font-size: 15px;
+            text-align: center;
+            margin: auto;
+            width: 15%;
+            padding: 20px;
+        }
+
+        .socialmedia {
+            display: flex;
+            justify-content: space-between;
+        }
